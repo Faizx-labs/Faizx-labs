@@ -23,7 +23,7 @@ Full-Stack Web & Software Developer building custom web applications, B2B ERP co
 
 ### 🌐 Connect & Direct Inquiries
 - **Website:** [faizx.faizx.workers.dev](https://workers.dev)
-- **LinkedIn:** [https://linkedin.com](https://linkedin.com)
+- **LinkedIn:** [https://www.linkedin.com/in/faiz-x](https://www.linkedin.com/in/faiz-x)
 - **X (Twitter):** [@Faiz_x_dev](https://x.com)
 - **Reddit:** [u/faizx_dev](https://reddit.com)
 - **Email:** hi.faizx@gmail.com
